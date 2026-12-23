@@ -8,7 +8,7 @@
 
 # Pokedex
 
-This is a reskin of a [previous project](https://github.com/andrewvallejo/phasebook) to make it my own.
+This is a reskin of a [previous project](https://phasebook.netlify.app/) to make it my own.
     
     
  </div>
@@ -32,7 +32,7 @@ The project is broken into five parts, each with a feature and a wireframe.
 
 I have chosen to use React as my framework and utilize other technologies like Redux and Tailwind CSS.
 
-The [project board](https://github.com/users/andrewvallejo/projects/2/views/1?visibleFields=%5B%22Title%22%2C%22Status%22%2C%22Labels%22%2C%22Repository%22%2C%22Assignees%22%5D) is where I organized all of my issues and objectives for my application. The **User Stories** drop-down is a high-level overview of what was required for the assignment.
+The project board is where I organized all of my issues and objectives for my application. The **User Stories** drop-down is a high-level overview of what was required for the assignment.
 
 - As a user, when I navigate to **website** in the application, I should see a list of GitHub issues for that repo, a portal with a list of robots, two search bars for name and tags, and a way to expand the robot's information
 - I should be able to scroll inside of the portal to see all robots
@@ -55,7 +55,7 @@ The [project board](https://github.com/users/andrewvallejo/projects/2/views/1?vi
 
     ![image](https://user-images.githubusercontent.com/17935770/153666873-d3fefd30-a57c-41e8-a9aa-b45779e9932d.png)
 
-    ### Visit [PhaseBook](https://phasebosok.netlify.app/)
+    ### Visit [PhaseBook](https://phasebook.netlify.app/)
 </details>
 
 
